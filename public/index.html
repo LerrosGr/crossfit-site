@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crossfit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:wght@100..900&family=Yantramanav:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="./css/modern-normalize.css"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="link header-logo" href="/">
+        <img
+          class="header-logo-img"
+          src="./img/header-logo.png"
+          alt="logo image"
+          width="135"
+          height="24"
+        />
+      </a>
+      <nav class="header-menu">
+        <ul class="list header-menu-list">
+          <li class="header-menu-item">
+            <a href="/" class="link header-menu-link is-current">Home</a>
+          </li>
+          <li class="list-item-navigation">
+            <a href="/" class="link header-menu-link">Pages</a>
+          </li>
+          <li class="list-item-navigation">
+            <a href="/" class="link header-menu-link">Portfolio</a>
+          </li>
+          <li class="list-item-navigation">
+            <a href="/" class="link header-menu-link">Blog</a>
+          </li>
+          <li class="list-item-navigation">
+            <a href="/" class="link header-menu-link">Shop</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-action">
+        <button class="submit-btn-header" type="button">Book now</button>
+        <button class="header-burger-btn" type="button">
+          <svg
+            class="header-burger-icon"
+            width="23"
+            height="12"
+            aria-label="burger-icon"
+          >
+            <use href="./icons/sprite.svg#icon-burger"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <h1 class="visually-hidden">Kropp Fitness Club</h1>
+      <section class="main-section">
+        <h2 class="visually-hidden">Upcoming events</h2>
+        <div class="main-wrapper">
+          <div class="main-info">
+            <svg class="main-section-icon" aria-label="arrow-down-right-icon">
+              <use href="./icons/sprite.svg#icon-arrow-down-right"></use>
+            </svg>
+            <p class="main-text">
+              New event <br />
+              coming up / <time datetime="06-07">june 7</time>&nbsp; -&nbsp;
+              <time datetime="06-13">13</time>
+            </p>
+          </div>
+          <h3 class="main-title">Crossfit</h3>
+        </div>
+        <div class="wrapper-pagination">
+          <ul class="main-pagination-list">
+            <li class="main-pagination-item">
+              <button class="main-pagination-btn" type="button"></button>
+            </li>
+            <li class="main-pagination-item">
+              <button class="main-pagination-btn" type="button"></button>
+            </li>
+            <li class="main-pagination-item">
+              <button
+                class="main-pagination-btn is-current"
+                type="button"
+              ></button>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section-motivation">
+        <h2 class="visually-hidden">Motivation</h2>
+        <ul class="motivation-list">
+          <li class="motivation-item">
+            <div class="motivation-card container">
+              <div class="motivatiom-card-body">
+                <div class="motivatiom-card-title-wrapper">
+                  <h3
+                    class="motivation-card-title backdrop-title"
+                    data-title="Strong"
+                  >
+                    Be you, just stronger!<br />
+                    Power is in you
+                  </h3>
+                </div>
+
+                <div class="motivation-card-description">
+                  <p class="motivation-card-text">
+                    Unum solum justo ex ius. Pro cu probo laboramus eius
+                    insolens euripidis te eos, ut agam tota.
+                  </p>
+                </div>
+
+                <a href="/" class="motivation-card-btn transparent-btn link"
+                  >View more
+                  <span class="transparent-icon-wrapper">
+                    <svg class="motivation-arrow-icon">
+                      <use href="./icons/sprite.svg#arrow-top-right-icon"></use>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+              <img
+                class="motivation-card-img"
+                src="./img/img-section-2.jpg.jpg"
+                width="518"
+                height="760"
+                alt="A man pulling himself up on a horizontal bar"
+              />
+            </div>
+          </li>
+          <li class="motivation-item">
+            <div class="motivation-card container">
+              <div class="motivatiom-card-body">
+                <div class="motivatiom-card-title-wrapper">
+                  <h3
+                    class="motivation-card-title backdrop-title"
+                    data-title="Start"
+                  >
+                    Today is the best <br />
+                    day to start!
+                  </h3>
+                  <div class="motivation-card-description">
+                    <p class="motivation-card-text">
+                      Sed abhorreant constituam consectetuer eu. At mei clita
+                      deserunt, his movet molestie nemore.
+                    </p>
+                  </div>
+                </div>
+                <div class="motivation-btn-wrapper">
+                  <a href="/" class="motivation-card-btn transparent-btn link"
+                    >View more
+                    <span class="transparent-icon-wrapper">
+                      <svg class="motivation-arrow-icon">
+                        <use
+                          href="./icons/sprite.svg#arrow-top-right-icon"
+                        ></use>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+              <img
+                class="motivation-card-img"
+                src="./img/motivation-img-2.jpg"
+                width="518"
+                height="760"
+                alt="A man with dumbbells"
+              />
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="technics-section">
+        <h2 class="visually-hidden">Technics of training</h2>
+        <ul class="technics-list">
+          <li class="technics-item">
+            <div class="technics-icon-wrap">
+              <svg class="technics-icon" width="150" height="140">
+                <use href="./icons/sprite.svg#technic-1-icon"></use>
+              </svg>
+              <svg class="technics-backdrop-icon" width="81" height="81">
+                <use href="./icons/sprite.svg#technics-arrow-icon"></use>
+              </svg>
+            </div>
+
+            <h3 class="technics-title">Maxpump</h3>
+          </li>
+          <li class="technics-item">
+            <div class="technics-icon-wrap">
+              <svg class="technics-icon" width="140" height="142">
+                <use href="./icons/sprite.svg#technic-2-icon"></use>
+              </svg>
+              <svg class="technics-backdrop-icon" width="81" height="81">
+                <use href="./icons/sprite.svg#technics-arrow-icon"></use>
+              </svg>
+            </div>
+
+            <h3 class="technics-title">aron gym</h3>
+          </li>
+          <li class="technics-item">
+            <div class="technics-icon-wrap">
+              <svg class="technics-icon" width="120" height="142">
+                <use href="./icons/sprite.svg#technic-3-icon"></use>
+              </svg>
+              <svg class="technics-backdrop-icon" width="81" height="81">
+                <use href="./icons/sprite.svg#technics-arrow-icon"></use>
+              </svg>
+            </div>
+
+            <h3 class="technics-title">fit & tone</h3>
+          </li>
+          <li class="technics-item">
+            <div class="technics-icon-wrap">
+              <svg class="technics-icon" width="140" height="142">
+                <use href="./icons/sprite.svg#technic-4-icon"></use>
+              </svg>
+              <svg class="technics-backdrop-icon" width="81" height="81">
+                <use href="./icons/sprite.svg#technics-arrow-icon"></use>
+              </svg>
+            </div>
+
+            <h3 class="technics-title">forza</h3>
+          </li>
+          <li class="technics-item">
+            <div class="technics-icon-wrap">
+              <svg class="technics-icon" width="150" height="142">
+                <use href="./icons/sprite.svg#technic-5-icon"></use>
+              </svg>
+              <svg class="technics-backdrop-icon" width="81" height="81">
+                <use href="./icons/sprite.svg#technics-arrow-icon"></use>
+              </svg>
+            </div>
+
+            <h3 class="technics-title">balance fitness</h3>
+          </li>
+          <li class="technics-item">
+            <div class="technics-icon-wrap">
+              <svg class="technics-icon" width="140" height="142">
+                <use href="./icons/sprite.svg#technic-6-icon"></use>
+              </svg>
+              <svg class="technics-backdrop-icon" width="81" height="81">
+                <use href="./icons/sprite.svg#technics-arrow-icon"></use>
+              </svg>
+            </div>
+
+            <h3 class="technics-title">body sculpt</h3>
+          </li>
+        </ul>
+      </section>
+      <section class="join-us">
+        <div class="join-us-video-wrapper">
+          <video
+            class="join-us-video"
+            src=""
+            width="960"
+            height="600"
+            poster="./img/join-us-img.jpg"
+          ></video>
+          <button class="join-us-play-btn" type="button">
+            Play
+            <span class="join-us-icon-wrapper">
+              <svg class="join-us-video-icon">
+                <use href="./icons/sprite.svg#arrow-top-right-icon"></use>
+              </svg>
+            </span>
+          </button>
+        </div>
+        <div class="join-us-body container">
+          <div class="join-us-title-wrapper">
+            <h2 class="join-us-title">Join us</h2>
+            <svg class="join-us-title-icon">
+              <use href="./icons/sprite.svg#icon-arrow-down-right"></use>
+            </svg>
+          </div>
+          <form class="join-us-form">
+            <header class="join-us-form-header">
+              <div class="join-us-form-title-wrapper">
+                <h3
+                  class="join-us-form-title backdrop-title title-big centered"
+                  data-title="Go!"
+                >
+                  Start here
+                </h3>
+              </div>
+              <p class="join-us-form-text">
+                fill the form below to start your journey
+              </p>
+            </header>
+            <div class="join-us-form-body">
+              <label class="visually-hidden" for="username">Name</label>
+              <input
+                class="join-us-form-input input"
+                type="text"
+                id="username"
+                name="name"
+                placeholder="Name"
+              />
+              <label class="visually-hidden" for="email">Email</label>
+              <input
+                class="join-us-form-input input"
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Email"
+              />
+              <button class="join-us-form-btn transparent-btn" type="submit">
+                Subscribe
+                <span class="transparent-icon-wrapper">
+                  <svg class="join-us-form-submit-icon">
+                    <use href="./icons/sprite.svg#arrow-top-right-icon"></use>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+      <section class="location-section">
+        <h2 class="visually-hidden">Location</h2>
+        <div class="location-section-wrapper">
+          <div class="location-map-img-wrapper">
+            <img
+              class="location-map-img"
+              src="./img/location-map-img.jpg"
+              alt="Map image"
+            />
+          </div>
+          <div class="location-body">
+            <div class="location-info-text-wrapper">
+              <div class="location-title-wrapper">
+                <h3
+                  class="location-title backdrop-title centered"
+                  data-title="Look"
+                >
+                  Find us near you
+                </h3>
+              </div>
+              <div class="location-text-wrapper">
+                <p class="location-text">
+                  Nec suas signiferumque id. An eum labore commodo principes.
+                  Usu diam noluisse cu, nam adipisci
+                </p>
+              </div>
+            </div>
+
+            <div class="location-btn-wrapper">
+              <a href="/" class="location-btn transparent-btn link"
+                >View more
+                <span class="transparent-icon-wrapper">
+                  <svg class="location-arrow-icon">
+                    <use href="./icons/sprite.svg#arrow-top-right-icon"></use>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="family-section">
+        <h2 class="visually-hidden">Family gallery</h2>
+        <div class="container"><div class="family-body">
+          
+          <h3
+            class="family-title backdrop-title title-big centered"
+            data-title="Part"
+          >
+            Be a part of our fit family
+          </h3>
+           <p class="family-text">
+            Training helps you think and feel better. join us!
+          </p>
+        </div></div>
+        
+       
+        <div class="family-images">
+          <img
+            class="family-image"
+            src="./img/family-image-1.jpg"
+            alt="Training people"
+            width="414"
+            height="479"
+          />
+          <img
+            class="family-image"
+            src="./img/family-image-2.jpg"
+            alt="Training people"
+            width="744"
+            height="479"
+          /><img
+            class="family-image"
+            src="./img/family-image-3.jpg"
+            alt="Training people"
+            width="396"
+            height="479"
+          /><img
+            class="family-image"
+            src="./img/family-image-4.jpg"
+            alt="Training people"
+            width="396"
+            height="479"
+          /><img
+            class="family-image"
+            src="./img/family-image-5.jpg"
+            alt="Training people"
+            width="414"
+            height="479"
+          />
+        </div>
+      </section>
+      <section class="calculate-section">
+        <div class="calculate-inner container">
+          <div class="calculate-body">
+            <h2 class="calculate-title backdrop-title" data-title="Bmi">
+              Input your BMI
+            </h2>
+            <div class="calculate-description">
+              <p class="calculate-text">
+                Duo graece ponderum ne, ei mel aliquando. Pro te tamquam
+                nonumes, nam no nemore epicurei
+              </p>
+            </div>
+            <form class="calculate-form">
+              <div class="calculate-form-body">
+                <label class="visually-hidden" for="height">Height</label>
+                <input
+                  name="height"
+                  id="height"
+                  type="number"
+                  class="calculate-form-input input"
+                  placeholder="Height / cm"
+                />
+                <label class="visually-hidden" for="weight">Weight</label>
+                <input
+                  name="weight"
+                  id="weight"
+                  type="number"
+                  class="calculate-form-input input"
+                  placeholder="Weight / kg"
+                />
+                <label class="visually-hidden" for="age">Age</label>
+                <input
+                  name="age"
+                  id="age"
+                  type="number"
+                  class="calculate-form-input input"
+                  placeholder="Age"
+                />
+                <label class="visually-hidden" for="gender">Gender</label>
+                <select
+                  class="calculate-form-input input"
+                  name="gender"
+                  id="gender"
+                  required
+                >
+                  <option value="" disabled selected>Gender</option>
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                </select>
+
+                <label class="visually-hidden" for="activity-factor"
+                  >Activity factor</label
+                >
+                <select
+                  class="calculate-form-input input wide"
+                  name="activity-factor"
+                  id="activity-factor"
+                  required
+                >
+                  <option value="" disabled selected>
+                    Select an activity factor:
+                  </option>
+                  <option value="hard">Hard</option>
+                  <option value="medium">Medium</option>
+                  <option value="easy">Easy</option>
+                </select>
+              </div>
+              <button class="calculate-form-btn transparent-btn" type="submit">
+                Calculate
+                <span class="transparent-icon-wrapper">
+                  <svg class="calculate-arrow-icon">
+                    <use href="./icons/sprite.svg#arrow-top-right-icon"></use>
+                  </svg>
+                </span>
+              </button>
+            </form>
+          </div>
+          <div class="calculate-table-wrapper">
+            <table class="calculate-table">
+              <thead>
+                <tr>
+                  <th>BMI</th>
+                  <th>Weight status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Below 18.5</td>
+                  <td>Underweight</td>
+                </tr>
+                <tr>
+                  <td>18.5 - 24.9</td>
+                  <td>Healthy</td>
+                </tr>
+                <tr>
+                  <td>25.0 - 29.9</td>
+                  <td>Overweight</td>
+                </tr>
+                <tr>
+                  <td>30.0 - and Above</td>
+                  <td>Obese</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="2">
+                    <b> BMR</b> Metabolic Rate / <b>BMI</b> Body Mass Index
+                  </td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-main">
+        <div class="footer-main-inner container">
+          <header class="footer-header">
+            <a class="footer-logo link" href="/">
+              <img
+                class="footer-logo-img"
+                src="./img/header-logo.png"
+                alt="logo image"
+                
+                height="50"
+              />
+            </a>
+            <div class="footer-description-wrapper">
+              <p class="footer-description">
+              please feel free to send us an e-mail at
+              <a
+                class="footer-description footer-text-link link"
+                href="mailto:kropp@qodeinteractive.com"
+                >kropp@qodeinteractive.com</a
+              >
+              For any additional inquiries
+            </p>
+            </div>
+            
+          </header>
+          <div class="footer-body">
+            <div class="footer-column">
+              <h2 class="footer-column-title">About</h2>
+              <p class="footer-column-about-text footer-body-text">
+                Shape up your site with Kropp, a theme especially made for
+                fitness & gym websites.
+              </p>
+            </div>
+            <div class="footer-column">
+              <h2 class="footer-column-title">Working hours</h2>
+              <div class="footer-schedule footer-body-text">
+                Monday - Friday <br />
+                <time datetime="05:30/24:00">05:30 - 24:00</time>
+              </div>
+              <div class="footer-schedule footer-body-text">
+                Weekdays <br />
+                <time datetime="00:00/24:00">00:00 - 24:00</time>
+              </div>
+            </div>
+
+              <div class="footer-column">
+                <h2 class="footer-column-title">Location</h2>
+                <address class="footer-address footer-body-text">
+                  68 Jay Street, Brooklyn, <br />
+                  NY 11201, United States
+                </address>
+                <div class="footer-contacts">
+                  <ul class="footer-contacts-list">
+                    <li class="footer-contacts-item">
+                      <a
+                        class="footer-contacts-link footer-text-link footer-body-text  link "
+                        href="mailto:kropp@qodeinteractive.com"
+                        >kropp@qodeinteractive.com</a
+                      >
+                    </li>
+                    <li class="footer-contacts-item">
+                      <a
+                        class="footer-contacts-link footer-text-link footer-body-text link"
+                        href="tel:+17184076400"
+                        >+ (1) 718 - 407 - 6400</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="footer-column">
+                <div class="footer-column-title-wrapper">
+                  <h2 class="footer-column-title">Start now</h2>
+                <svg class="footer-column-title-icon" width="16" height="16">
+                  <use href="./icons/sprite.svg#footer-arrow-icon"></use>
+                </svg>
+                </div>
+                
+                <form class="footer-subscribe">
+                  <label class="visually-hidden" for="subscribe-email"
+                    >Email</label
+                  >
+                  <input
+                    class="footer-subscribe-input input"
+                    type="email"
+                    name="subscribe-email"
+                    id="subscribe-email"
+                    placeholder="Email"
+                  />
+                  <button
+                    class="footer-subscribe-btn button"
+                    type="submit"
+                    title="Subscribe"
+                  >
+                    <span class="visually-hidden">Subscribe</span>
+                    <span class="transparent-icon-wrapper footer-subscribe-input-btn">
+                      <svg class="footer-arrow-icon">
+                        <use
+                          href="./icons/sprite.svg#arrow-top-right-icon"
+                        ></use>
+                      </svg>
+                    </span>
+                  </button>
+                </form>
+                <div class="footer-soc1als">
+                  <ul class="footer-soc1als-list">
+                    <li class="footer-soc1als-item">
+                      <a
+                        href="/"
+                        class="footer-soc1als-link link"
+                        target="_blank"
+                      >
+                        <svg class="footer-soc1als-icon">
+                          <use href="./icons/sprite.svg#tik-tok-icon"></use>
+                        </svg>
+                      </a>
+                    </li>
+                    <li class="footer-soc1als-item">
+                      <a
+                        href="/"
+                        class="footer-soc1als-link link"
+                        target="_blank"
+                      >
+                        <svg class="footer-soc1als-icon">
+                          <use href="./icons/sprite.svg#youtube-icon"></use>
+                        </svg>
+                      </a>
+                    </li>
+                    <li class="footer-soc1als-item">
+                      <a
+                        href="/"
+                        class="footer-soc1als-link link"
+                        target="_blank"
+                      >
+                        <svg class="footer-soc1als-icon">
+                          <use href="./icons/sprite.svg#insta-icon"></use>
+                        </svg>
+                      </a>
+                    </li>
+                    <li class="footer-soc1als-item">
+                      <a
+                        href="/"
+                        class="footer-soc1als-link link"
+                        target="_blank"
+                      >
+                        <svg class="footer-soc1als-icon">
+                          <use href="./icons/sprite.svg#facebook-icon"></use>
+                        </svg>
+                      </a>
+                    </li>
+                    <li class="footer-soc1als-item">
+                      <a
+                        href="/"
+                        class="footer-soc1als-link link"
+                        target="_blank"
+                      >
+                        <svg class="footer-soc1als-icon">
+                          <use href="./icons/sprite.svg#twitter-icon"></use>
+                        </svg>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-extra">
+        <div class="footer-extra-inner container">
+          <div class="footer-copyright">
+            © <time datetime="2022">2022</time> Qode Interactive, All Rights
+            Reserved | <a class="footer-text-link link" href="/">Privacy Policy</a> |
+            <a class=" footer-text-link link" href="/">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal-overlay">
+      <div class="modal">
+        <nav class="header-menu">
+          <ul class="list header-menu-list">
+            <li class="header-menu-item">
+              <a href="/" class="link header-menu-link is-current">HOME</a>
+            </li>
+            <li class="list-item-navigation">
+              <a href="/" class="link header-menu-link">PAGES</a>
+            </li>
+            <li class="list-item-navigation">
+              <a href="/" class="link header-menu-link">PORTFOLIO</a>
+            </li>
+            <li class="list-item-navigation">
+              <a href="/" class="link header-menu-link">BLOG</a>
+            </li>
+            <li class="list-item-navigation">
+              <a href="/" class="link header-menu-link">SHOP</a>
+            </li>
+          </ul>
+        </nav>
+        <button class="close-btn" type="button">
+          <svg
+            class="close-btn-icon"
+            width="24"
+            height="24"
+            aria-label="close-icon-btn"
+          >
+            <use href="./icons/sprite.svg#icon-close"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
